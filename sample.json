@@ -1,0 +1,37 @@
+{
+  "windowSize": 4,
+  "scoresToUse": 2,
+  "benchmark": 72,
+  "allowance": 0.8,
+  "players": [
+    {
+      "name": "Rowan",
+      "scores": [
+        49,
+        67,
+        54,
+        60,
+        58,
+        63
+      ]
+    },
+    {
+      "name": "Vale",
+      "scores": [
+        85,
+        74,
+        80
+      ]
+    },
+    {
+      "name": "Quinn",
+      "scores": [
+        68
+      ]
+    },
+    {
+      "name": "Sage",
+      "scores": []
+    }
+  ]
+}
