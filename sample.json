@@ -3,6 +3,7 @@
   "scoresToUse": 2,
   "benchmark": 72,
   "allowance": 0.8,
+  "minimumRounds": 2,
   "players": [
     {
       "name": "Rowan",

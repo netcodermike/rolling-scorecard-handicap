@@ -15,6 +15,8 @@ dotnet bin/Release/net8.0/App.dll sample.json
 
 Add `--summary` after the input path for a readable terminal report.
 
+Set optional `minimumRounds` between 1 and `windowSize` to require a minimum history before issuing an adjustment. The report still shows the selected scores and average. It gives a null adjustment and the number of additional rounds needed until the player qualifies. Omit the setting to calculate an adjustment as soon as a score is available.
+
 ## Input and calculation
 
 Enter `windowSize` (rounds to consider), `scoresToUse` (rounds included in the mean), a nonnegative `benchmark`, and an `allowance` from zero to one. List `players` with unique names and their nonnegative integer `scores`, oldest first. This calculator treats lower scores as better.
